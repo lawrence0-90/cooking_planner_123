@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body class="dashboard-body">
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fa-solid fa-utensils"></i>
+            </div>
+            <div class="Logo-name">
+                <h1>Recipe <br> Cooking <br> Planner</h1>
+            </div>
+        </div>
+
+        <nav class="navigation">
+            <a href="Dashboard.html" class="nav-btn">
+                <span>View <br> Recipes</span>
+            </a>
+            <a href="MealPlanner.html" class="nav-btn">
+                <span>View <br> Meal Planner</span>
+            </a>
+            <a href="#" class="nav-btn add-recipe-btn">
+                <span class="plus-sign">+</span>
+                <span>Add <br> Recipe</span>
+            </a>
+        </nav>
+    </header>
+
+    <div class="top-paragraph">
+        <p>Authentic Gourmet Cambodian & Asian Cuisine</p>
+        <h1>Prepare your daily menu <br> Easily and deliciously</h1>
+        <h4>Find popular Khmer and Asian recipes, plan your weekly meals, and automatically generate a <br> shopping list for ingredients.</h4>
+    </div>
+
+    <div class="dashboard-main">
+        <div class="top-bar-box">
+            <div class="search-section">
+                <div class="search-input">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="search-input" placeholder="Search recipes">
+                </div>
+            </div>
+        </div>
+
+        <div class="grid-box" id="recipe-grid">
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/FRIED_BEEF_SLICED_WITH_REDN_ANTS.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>FRIED BEEF SLICED WITH RED ANTS</h3>
+                </div>
+            </div>
+            
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/FishAmok.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Fish Amok</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Beef_Lok_Lak.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>BEEF LOK LAK</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/GRILLED_LONG_EGGPLANT.png">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>GRILLED LONG EGGPLANT</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Khmer_Beef_Stew.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Khmer Beef Stew</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Fried_Crab_with_Kampot_Pepper.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Fried Crab with Kampot Pepper</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Grilled_Prahok.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Grilled Prahok</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Kuy_Teav.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Kuy Teav</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/LAMB_CHOP.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>LAMB CHOP</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Num_Banh_Chok.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Num Banh Chok</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Samlor_Machu_Trey.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Samlor Machu Trey</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Stir-Fried_Cabbage_with_Egg.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Stir-Fried Cabbage with Egg</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Stir-Fried_Chicken_with_Khmer_Kroeung.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Stir-Fried Chicken with Khmer Kroeung</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Stir-Fried_Squid_with_Pepper.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Stir-Fried Squid with Pepper</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/VEGAN_FRESH_SPRING_ROLL.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>VEGAN FRESH SPRING ROLL</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/CLAY_POT_FISH & VERMICELLI .jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>CLAY POT FISH & VERMICELLI</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Beef_with_Chinese_Broccoli.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Beef with Chinese Broccoli</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Bai_Cha_Mreah_Prov.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Bai Cha Mreah Prov</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/STRAW_MUSHROOM_LOK_LAK_STYLE.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>STRAW MUSHROOM LOK LAK STYLE</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Apple_Oatmeal.jpg">
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Apple Oatmeal</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Avocado & Black_Bean_Eggs.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Avocado & Black Bean Eggs</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/boiled_eggs & toast.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Boiled Eggs & Toast</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Greek_yogurt & Berries.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Greek Yogurt & Berries</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Maple_Chicken_Breakfast_Sausage.jpg"  >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Maple Chicken Breakfast Sausage</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Sweet_and_Spicy_Breakfast_Sausage.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Sweet and Spicy Breakfast Sausage</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Yogurt_Granola_Bowl.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Yogurt Granola Bowl</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Roasted_Chickpea_Tomato_and_Chicken_Bowl.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Roasted Chickpea Tomato and Chicken Bowl</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Egg_and_Avocado_Toast.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Egg and Avocado Toast</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Smoothie_Bowl.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Smoothie Bowl</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Chocolate_Hazelnut_Smoothie_Bowl.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Chocolate Hazelnut Smoothie Bowl</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Keto_Salad_Bowl.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Keto Salad Bowl</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Tropical_Yogurt_Granola_Bowl.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Tropical Yogurt Granola Bowl</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Banana_Pancakes.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Banana Pancakes</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Savory_Breakfast_Salad_Bowl.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Savory Breakfast Salad Bowl</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Savory_Filled_Egg_Wrap.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Savory Filled Egg Wrap</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Loaded_Creamy_Porridge.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Loaded Creamy Porridge</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Spaghetti_and_Meatballs.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Spaghetti and Meatballs</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Caprese_Grilled_Chicken.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Caprese Grilled Chicken</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Zuurkoolstamppot.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Zuurkoolstamppot</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Skillet_Caprese_Chicken.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Skillet Caprese Chicken</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Caprese_Chicken.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Caprese Chicken</h3>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="box-image">
+                    <img src="../Foodimg/Skillet_Lemon_Chicken_with_Potatoes_and_Greens.jpg" >
+                    <div class="action-buttons">
+                        <button class="edit-btn" title="Edit"><i class="fa-solid fa-pen"></i></button>
+                        <button class="delete-btn" title="Delete"><i class="fa-solid fa-trash"></i></button>
+                    </div>
+                </div>
+                <div class="box-info">
+                    <h3>Skillet Lemon Chicken with Potatoes and Greens</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="social">
+            <h3>Social</h3>
+            <p>Instagram</p>
+            <p>Youtube</p>
+            <p>Facebook</p>
+            <p>Tiktok</p>
+            <p>X (Twitter)</p>
+        </div>
+
+        <div class="shop">
+            <h3>Shop</h3>
+            <p>About</p>
+            <p>Process</p>
+            <p>Learn</p>
+            <p>Environment</p>
+            <p>Service</p>
+        </div>
+
+        <div class="location">
+            <h3>Location</h3>
+            <p>Cambodia</p>
+            <p>Phnom Penh, Toul Kork</p>
+        </div>
+
+        <div class="contact-us">
+            <h3>Contact us</h3>
+            <p>PreahKrya@gmail.com</p>
+            <p>+855 123456789</p>
+        </div>
+    </footer>
+
+</body>
+</html>
